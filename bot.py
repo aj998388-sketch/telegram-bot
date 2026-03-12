@@ -3,7 +3,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 TOKEN = "8760867592:AAEQv5hGDrEILVK8Z8iv2J74WcRAFdWgRys"
 
-CHANNEL_LINK = "https://t.me/+v8pjTUc38sljNjdl"
+CHANNEL_LINK = "https://t.me/+OSIshym68IJkZGZl"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
